@@ -1,0 +1,9 @@
+node_modules
+.next
+.vercel
+.env*
+*.log
+# local only: audit, plan and image tools
+docs
+scripts
+design-backups
